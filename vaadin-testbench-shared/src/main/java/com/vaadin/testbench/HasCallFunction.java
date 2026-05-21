@@ -13,6 +13,8 @@ import org.openqa.selenium.WebElement;
 public interface HasCallFunction extends WebElement {
 
     /**
+     * A simple change to test external PR
+     *
      * Invoke the given method on this element using the given arguments as
      * arguments to the method.
      *
